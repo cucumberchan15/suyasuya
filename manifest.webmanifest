@@ -1,0 +1,16 @@
+{
+  "name": "すやすや記録",
+  "short_name": "すやすや",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eaf8ff",
+  "theme_color": "#dff3ff",
+  "icons": [
+    {
+      "src": "rinu_suyasuy_icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
